@@ -22,6 +22,19 @@ function journal --description "Open a day's report, defaults to yesterday"
     end
 end
 
+function note --description "Log work the machine can't see, e.g. note 30m call with Sam. No args lists today's"
+    set -l file $__journal_dir/notes.tsv
+    if test (count $argv) -eq 0
+        test -f $file; or return
+        awk -F'\t' -v day=(date +%F) 'index($1, day) == 1 { print substr($1, 12, 5) "  " $2 }' $file
+        return
+    end
+    # printf, not string join, which parses a leading dash as an option
+    set -l text (printf '%s ' $argv | string replace -a \t ' ' | string trim)
+    mkdir -p $__journal_dir
+    printf '%s\t%s\n' (date +%Y-%m-%dT%H:%M:%S) $text >> $file
+end
+
 function __dayreport_morning
     set -l today (date +%F)
     set -l yesterday (__dayreport_yesterday)

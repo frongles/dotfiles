@@ -35,8 +35,6 @@
     algorithm = histogram
     mnemonicPrefix = true   # i/ w/ c/ instead of a/ b/ — tells you index vs worktree vs commit
     renames = copies        # detect copies, not just renames
-[diff "rust"]
-    xfuncname = "^[ \t]*(pub|fn|impl|struct|enum|trait|mod)[^;]*$"
 [push]
     autoSetupRemote = true
     followTags = true
@@ -57,3 +55,5 @@
     verbose = true
     prune = true
     pruneTags = true
+[url "git@github.com:"]
+	insteadOf = https://github.com/

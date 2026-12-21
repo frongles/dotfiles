@@ -4,6 +4,7 @@ if status is-interactive
     starship init fish | source
     step completion fish | source
     docker completion fish | source
+    pueue completions fish | source
     fish_vi_key_bindings
 
     set -g fish_escape_delay_ms 10
@@ -42,6 +43,7 @@ set -gx PSQL_PAGER "bat --wrap never --plain"
 fish_add_path $HOME/go/bin
 fish_add_path $HOME/.local/bin
 fish_add_path "$HOME/.cargo/bin"
+fish_add_path --move /opt/homebrew/bin /opt/homebrew/sbin
 
 
 # Cargo cross automation

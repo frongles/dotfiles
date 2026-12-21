@@ -4,7 +4,15 @@ auto_env = true
 [settings.github]
 credential_command = "gh auth token"
 
+[settings.self_update]
+auto = true
+
+[settings.tool_update]
+self_update_first = true
+
 [tools]
+age = "latest"
+ansible = { version = "latest", expose = ["ansible-core"] }
 bat = "latest"
 bottom = "latest"
 caddy = "latest"
@@ -26,6 +34,11 @@ jq = "latest"
 lua = "latest"
 neovim = "latest"
 node = "lts"
+"pypi:ansible-lint" = "latest"
+"pypi:httpie" = "latest"
+"pypi:iredis" = "latest"
+"pypi:pgcli" = "latest"
+"pypi:posting" = "latest"
 ripgrep = "latest"
 rust = "latest"
 sccache = "latest"

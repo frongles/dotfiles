@@ -121,6 +121,12 @@ require("lazy").setup({
 				map("n", "<leader>gd", gs.toggle_deleted, "Git toggle deleted (inline old lines)")
 				map("n", "<leader>gs", gs.stage_hunk, "Git stage hunk")
 				map("n", "<leader>gr", gs.reset_hunk, "Git reset hunk")
+				map("v", "<leader>gs", function()
+					gs.stage_hunk({ vim.fn.line("."), vim.fn.line("v") })
+				end, "Git stage selection")
+				map("v", "<leader>gr", function()
+					gs.reset_hunk({ vim.fn.line("."), vim.fn.line("v") })
+				end, "Git reset selection")
 
 				-- navigation (like Xcode next/prev change)
 				map("n", "]c", function()

@@ -17,7 +17,8 @@ keymap("n", "<leader>s", "<cmd>split<CR>", { desc = "Split window horizontally" 
 keymap("n", "<leader>th", function()
 	vim.treesitter.stop()
 	vim.treesitter.start()
-end, { desc = "Reset Treesitter highlighting" })
+	vim.lsp.semantic_tokens.force_refresh()
+end, { desc = "Reset Treesitter and LSP semantic highlighting" })
 
 vim.keymap.set("n", "<leader>/", function()
 	require("telescope.builtin").current_buffer_fuzzy_find()
