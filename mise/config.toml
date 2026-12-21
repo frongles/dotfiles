@@ -9,6 +9,7 @@ auto = true
 
 [settings.tool_update]
 self_update_first = true
+global_auto = true
 
 [tools]
 age = "latest"
