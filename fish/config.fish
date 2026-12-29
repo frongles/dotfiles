@@ -44,6 +44,9 @@ fish_add_path $HOME/go/bin
 fish_add_path $HOME/.local/bin
 fish_add_path "$HOME/.cargo/bin"
 fish_add_path --move /opt/homebrew/bin /opt/homebrew/sbin
+if test -f "$HOME/export-esp.sh"
+    source "$HOME/export-esp.sh"
+end
 
 
 # Cargo cross automation
