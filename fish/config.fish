@@ -14,6 +14,7 @@ if status is-interactive
     alias gl="git lg"
     alias gd="git diff"
     alias gw="./gradlew"
+    alias img="chafa -f kitty --passthrough tmux"
 
     source "$__fish_config_dir/completions/gradlew.fish"
     set -g fish_color_autosuggestion brblack
