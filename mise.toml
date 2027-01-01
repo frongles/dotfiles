@@ -9,3 +9,4 @@
 "~/.config/nvim" = { mode = "symlink", source = "nvim" }
 "~/.config/pgcli/config" = { mode = "symlink", source = "pgcli/config" }
 "~/.config/starship.toml" = { mode = "symlink", source = "starship.toml" }
+"~/.ssh/defaults.conf" = { mode = "symlink", source = "ssh/defaults.conf" }
