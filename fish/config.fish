@@ -2,9 +2,11 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
     mise activate fish | source
     starship init fish | source
-    step completion fish | source
-    docker completion fish | source
-    pueue completions fish | source
+
+    type -q step; and step completion fish | source
+    type -q docker; and docker completion fish | source
+    type -q pueue; and pueue completions fish | source
+
     fish_vi_key_bindings
 
     set -g fish_escape_delay_ms 10
