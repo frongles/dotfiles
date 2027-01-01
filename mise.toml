@@ -1,0 +1,11 @@
+[dotfiles]
+"~/.gitconfig" = { mode = "symlink", source = ".gitconfig" }
+"~/.gitignore" = { mode = "symlink", source = ".gitignore" }
+"~/.gitmessage" = { mode = "symlink", source = ".gitmessage" }
+"~/.tmux.conf" = { mode = "symlink", source = ".tmux.conf" }
+"~/.zshrc" = { mode = "symlink", source = ".zshrc" }
+"~/.config/fish" = { mode = "symlink", source = "fish" }
+"~/.config/mise" = { mode = "symlink", source = "mise" }
+"~/.config/nvim" = { mode = "symlink", source = "nvim" }
+"~/.config/pgcli/config" = { mode = "symlink", source = "pgcli/config" }
+"~/.config/starship.toml" = { mode = "symlink", source = "starship.toml" }
