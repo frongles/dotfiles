@@ -1,6 +1,6 @@
 [dotfiles]
 "~/.gitconfig" = { mode = "symlink", source = ".gitconfig" }
-"~/.gitignore" = { mode = "symlink", source = ".gitignore" }
+"~/.gitignore" = { mode = "symlink", source = "gitignore.global" }
 "~/.gitmessage" = { mode = "symlink", source = ".gitmessage" }
 "~/.tmux.conf" = { mode = "symlink", source = ".tmux.conf" }
 "~/.zshrc" = { mode = "symlink", source = ".zshrc" }

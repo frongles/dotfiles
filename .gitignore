@@ -1,7 +1,2 @@
-*.o
-.DS_Store
-.idea*
-*~
-.vscode/
-pgcli/history
-pgcli/log
+/pgcli/history
+/pgcli/log
